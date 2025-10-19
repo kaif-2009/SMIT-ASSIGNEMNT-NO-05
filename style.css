@@ -1,0 +1,156 @@
+body{
+    background-color: rgb(132, 130, 230);
+}
+.twelve {
+    border-right: 4px solid black;
+    height: 62px;
+}
+
+.twelve1 {
+    border-top: 4px solid black;
+    border-top-right-radius: 5px;
+    border-right: 4px solid black;
+    border-bottom-right-radius: 5px;
+    border-bottom: 4px solid black;
+    border-bottom-left-radius: 5px;
+    width: 25px;
+    height: 25px;
+}
+
+.twelve2 {
+    border-left: 4px solid black;
+    border-bottom: 4px solid black;
+    border-bottom-left-radius: 5px;
+    width: 25px;
+    height: 25px;
+}
+
+.grand {
+    display: flex;
+    gap: 5px;
+}
+
+.eleven {
+    border-right: 4px solid black;
+    height: 62px;
+}
+
+.eleven1 {
+    border-right: 4px solid black;
+    width: 25px;
+    height: 62px;
+}
+
+.grand1 {
+    display: flex;
+}
+
+.ten {
+    border-right: 4px solid black;
+    height: 62px;
+}
+
+.ten1 {
+    border: 4px solid black;
+    width: 25px;
+    height: 54px;
+    border-radius: 5px;
+}
+
+.grand2 {
+    display: flex;
+    gap: 5px;
+}
+
+.nine {
+    border: 4px solid black;
+    border-radius: 5px;
+    width: 40px;
+    height: 25px;
+}
+
+.nine1 {
+    border-right: 4px solid black;
+    border-bottom-right-radius: 5px;
+    border-bottom: 4px solid black;
+    width: 43px;
+    height: 25px;
+}
+
+.eight {
+    border: 4px solid black;
+
+    border-radius: 5px;
+    width: 40px;
+    height: 25px;
+}
+
+.eight1 {
+    border: 4px solid black;
+    border-top: none;
+    border-radius: 5px;
+    width: 40px;
+    height: 25px;
+}
+
+.seven {
+    border-top: 4px solid black;
+    border-right: 4px solid black;
+    border-top-right-radius: 5px;
+    width: 30px;
+    height: 25px;
+}
+
+.seven1 {
+    border-right: 4px solid black;
+    width: 30px;
+    height: 25px;
+}
+
+.line {
+    border: 2px solid black;
+    position: relative;
+    bottom: 28px;
+    left: 10px;
+    width: 25px;
+}
+
+.six {
+    border-top: 4px solid black;
+    border-left: 4px solid black;
+    border-top-left-radius: 5px;
+    width: 33px;
+    height: 25px;
+}
+
+.six1 {
+    border: 4px solid black;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    width: 30px;
+    height: 25px;
+}
+.five {
+    border-top: 4px solid black;
+    border-left: 4px solid black;
+    border-top-left-radius: 5px;
+    border-bottom: 4px solid black;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    width: 33px;
+    height: 25px;
+}
+
+.five1 {
+border-bottom: 4px solid black;
+border-right: 4px solid black;
+border-bottom-right-radius: 5px;
+    width: 33px;
+    height: 25px;
+}
+.h1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
